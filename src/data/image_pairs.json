@@ -1,0 +1,58 @@
+[
+  {
+    "locationId": "guntur-01",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2022-03-15", "label": "March 2022", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.39, 16.27, 80.48, 16.34] },
+    "t2": { "date": "2024-09-10", "label": "September 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.39, 16.27, 80.48, 16.34] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  },
+  {
+    "locationId": "vijayawada-01",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2021-11-20", "label": "November 2021", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.60, 16.47, 80.70, 16.54] },
+    "t2": { "date": "2024-07-05", "label": "July 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.60, 16.47, 80.70, 16.54] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  },
+  {
+    "locationId": "hyderabad-01",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2022-06-01", "label": "June 2022", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [78.33, 17.41, 78.42, 17.48] },
+    "t2": { "date": "2024-11-15", "label": "November 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [78.33, 17.41, 78.42, 17.48] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  },
+  {
+    "locationId": "hyderabad-02",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2021-08-10", "label": "August 2021", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [78.44, 17.35, 78.53, 17.42] },
+    "t2": { "date": "2024-04-22", "label": "April 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [78.44, 17.35, 78.53, 17.42] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  },
+  {
+    "locationId": "bengaluru-01",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2022-01-15", "label": "January 2022", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [77.62, 12.81, 77.71, 12.88] },
+    "t2": { "date": "2024-08-30", "label": "August 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [77.62, 12.81, 77.71, 12.88] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  },
+  {
+    "locationId": "bengaluru-02",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2022-04-20", "label": "April 2022", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [77.71, 12.94, 77.80, 13.00] },
+    "t2": { "date": "2024-10-05", "label": "October 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [77.71, 12.94, 77.80, 13.00] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  },
+  {
+    "locationId": "guntur-02",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2021-05-10", "label": "May 2021", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.49, 16.40, 80.57, 16.47] },
+    "t2": { "date": "2024-06-18", "label": "June 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.49, 16.40, 80.57, 16.47] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  },
+  {
+    "locationId": "vijayawada-02",
+    "renderer": "IllustrativeSatelliteImage",
+    "t1": { "date": "2022-09-05", "label": "September 2022", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.48, 16.54, 80.57, 16.61] },
+    "t2": { "date": "2024-05-20", "label": "May 2024", "source": "Locally generated illustration", "resolution": "Illustrative", "bbox": [80.48, 16.54, 80.57, 16.61] },
+    "note": "Illustrative generated imagery for the same study-area extent; not satellite data."
+  }
+]

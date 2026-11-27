@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "note": "ILLUSTRATIVE DEMONSTRATION DATA — Reference benchmarks only. Not actual satellite-based measurements.",
+    "generatedDate": "2024-11-27",
+    "version": "1.0.0"
+  },
+  "referenceBenchmarks": {
+    "source": "CLIMATE-06 Project Poster Benchmarks",
+    "note": "These are reference benchmark values reported in the project poster. They are NOT measurements from this demonstration website.",
+    "metrics": {
+      "roadExtractionAccuracy": 82.4,
+      "newRoadPrecision": 78.6,
+      "newRoadRecall": 81.1,
+      "falseAlertRate": 3.2,
+      "independentAreaValidation": 96.3,
+      "f1Score": 79.8,
+      "iou": 76.2,
+      "meanAveragePrecision": 80.1
+    }
+  },
+  "demonstrationSummary": {
+    "totalStudyAreas": 8,
+    "totalRoadSegments": 525,
+    "newRoadAlerts": 4,
+    "possibleChangeAlerts": 2,
+    "noChangeAreas": 2,
+    "averageConfidence": 85.7,
+    "totalRoadLengthKm": 450.5,
+    "newRoadLengthKm": 24.9,
+    "areasMonitored": ["Guntur", "Vijayawada", "Hyderabad", "Bengaluru"],
+    "states": ["Andhra Pradesh", "Telangana", "Karnataka"]
+  },
+  "perLocationResults": [
+    {
+      "locationId": "guntur-01",
+      "name": "Guntur Urban Expansion Zone",
+      "roadExtractionF1": 86.4,
+      "changeDetectionAccuracy": 87.3,
+      "precision": 84.2,
+      "recall": 88.6,
+      "iou": 81.3,
+      "processingTime": 12.4,
+      "note": "ILLUSTRATIVE"
+    },
+    {
+      "locationId": "vijayawada-01",
+      "name": "Vijayawada Ring Road Extension",
+      "roadExtractionF1": 91.2,
+      "changeDetectionAccuracy": 91.5,
+      "precision": 90.8,
+      "recall": 92.1,
+      "iou": 88.7,
+      "processingTime": 11.8,
+      "note": "ILLUSTRATIVE"
+    },
+    {
+      "locationId": "hyderabad-01",
+      "name": "Hyderabad HITEC City Corridor",
+      "roadExtractionF1": 73.8,
+      "changeDetectionAccuracy": 74.1,
+      "precision": 72.4,
+      "recall": 75.3,
+      "iou": 70.2,
+      "processingTime": 14.2,
+      "note": "ILLUSTRATIVE"
+    },
+    {
+      "locationId": "hyderabad-02",
+      "name": "Hyderabad Outer Ring Road Sector",
+      "roadExtractionF1": 96.1,
+      "changeDetectionAccuracy": 96.3,
+      "precision": 97.2,
+      "recall": 95.0,
+      "iou": 93.4,
+      "processingTime": 10.6,
+      "note": "ILLUSTRATIVE"
+    },
+    {
+      "locationId": "bengaluru-01",
+      "name": "Bengaluru Electronic City Phase III",
+      "roadExtractionF1": 83.4,
+      "changeDetectionAccuracy": 83.7,
+      "precision": 82.1,
+      "recall": 84.8,
+      "iou": 79.6,
+      "processingTime": 13.1,
+      "note": "ILLUSTRATIVE"
+    },
+    {
+      "locationId": "bengaluru-02",
+      "name": "Bengaluru Whitefield Tech Corridor",
+      "roadExtractionF1": 94.6,
+      "changeDetectionAccuracy": 94.8,
+      "precision": 95.3,
+      "recall": 94.1,
+      "iou": 91.8,
+      "processingTime": 11.2,
+      "note": "ILLUSTRATIVE"
+    },
+    {
+      "locationId": "guntur-02",
+      "name": "Guntur-Mangalagiri Highway Bypass",
+      "roadExtractionF1": 88.9,
+      "changeDetectionAccuracy": 89.2,
+      "precision": 87.8,
+      "recall": 90.6,
+      "iou": 85.4,
+      "processingTime": 12.0,
+      "note": "ILLUSTRATIVE"
+    },
+    {
+      "locationId": "vijayawada-02",
+      "name": "Vijayawada Amaravati Access Road",
+      "roadExtractionF1": 68.2,
+      "changeDetectionAccuracy": 68.5,
+      "precision": 66.8,
+      "recall": 69.7,
+      "iou": 63.9,
+      "processingTime": 15.3,
+      "note": "ILLUSTRATIVE"
+    }
+  ],
+  "monthlyAlerts": [
+    { "month": "Jan 2024", "newRoad": 1, "possibleChange": 0, "noChange": 2 },
+    { "month": "Feb 2024", "newRoad": 0, "possibleChange": 1, "noChange": 1 },
+    { "month": "Mar 2024", "newRoad": 2, "possibleChange": 0, "noChange": 1 },
+    { "month": "Apr 2024", "newRoad": 1, "possibleChange": 0, "noChange": 2 },
+    { "month": "May 2024", "newRoad": 0, "possibleChange": 1, "noChange": 1 },
+    { "month": "Jun 2024", "newRoad": 2, "possibleChange": 1, "noChange": 1 },
+    { "month": "Jul 2024", "newRoad": 1, "possibleChange": 0, "noChange": 2 },
+    { "month": "Aug 2024", "newRoad": 2, "possibleChange": 0, "noChange": 1 },
+    { "month": "Sep 2024", "newRoad": 1, "possibleChange": 1, "noChange": 1 },
+    { "month": "Oct 2024", "newRoad": 0, "possibleChange": 1, "noChange": 2 },
+    { "month": "Nov 2024", "newRoad": 1, "possibleChange": 1, "noChange": 1 }
+  ],
+  "confidenceDistribution": [
+    { "range": "60-70%", "count": 1 },
+    { "range": "70-80%", "count": 2 },
+    { "range": "80-85%", "count": 2 },
+    { "range": "85-90%", "count": 2 },
+    { "range": "90-95%", "count": 1 },
+    { "range": "95-100%", "count": 2 }
+  ]
+}
